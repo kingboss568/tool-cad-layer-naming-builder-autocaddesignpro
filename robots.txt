@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://layers.autocaddesignpro.com/sitemap.xml
