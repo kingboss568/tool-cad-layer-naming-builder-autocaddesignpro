@@ -1,0 +1,45 @@
+CAD Layer Naming Builder
+
+CAD Layer Naming Builder is a practical design system workspace for creative director teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://layers.autocaddesignpro.com/
+- https://layers.autocaddesignpro.com/tool/
+- https://layers.autocaddesignpro.com/workspace/
+- https://layers.autocaddesignpro.com/reports/
+- https://layers.autocaddesignpro.com/guides/
+- https://layers.autocaddesignpro.com/library/
+- https://layers.autocaddesignpro.com/templates/
+- https://layers.autocaddesignpro.com/compare/
+- https://layers.autocaddesignpro.com/checklists/
+- https://layers.autocaddesignpro.com/integrations/
+- https://layers.autocaddesignpro.com/settings/
+- https://layers.autocaddesignpro.com/plans/
+- https://layers.autocaddesignpro.com/faq/
+- https://layers.autocaddesignpro.com/privacy/
+- https://layers.autocaddesignpro.com/about/
+- https://layers.autocaddesignpro.com/guides/check-color-contrast-1/
+- https://layers.autocaddesignpro.com/guides/build-a-type-scale-2/
+- https://layers.autocaddesignpro.com/guides/draft-a-brand-kit-3/
+- https://layers.autocaddesignpro.com/guides/define-spacing-tokens-4/
+- https://layers.autocaddesignpro.com/guides/compare-component-options-5/
+- https://layers.autocaddesignpro.com/guides/export-design-notes-6/
+- https://layers.autocaddesignpro.com/guides/check-color-contrast-7/
+- https://layers.autocaddesignpro.com/guides/build-a-type-scale-8/
+- https://layers.autocaddesignpro.com/guides/draft-a-brand-kit-9/
+- https://layers.autocaddesignpro.com/guides/define-spacing-tokens-10/
+- https://layers.autocaddesignpro.com/guides/compare-component-options-11/
+- https://layers.autocaddesignpro.com/guides/export-design-notes-12/
+- https://layers.autocaddesignpro.com/guides/check-color-contrast-13/
+- https://layers.autocaddesignpro.com/guides/build-a-type-scale-14/
+- https://layers.autocaddesignpro.com/guides/draft-a-brand-kit-15/
+- https://layers.autocaddesignpro.com/guides/define-spacing-tokens-16/
+- https://layers.autocaddesignpro.com/guides/compare-component-options-17/
+- https://layers.autocaddesignpro.com/guides/export-design-notes-18/
+- https://layers.autocaddesignpro.com/guides/check-color-contrast-19/
+- https://layers.autocaddesignpro.com/guides/build-a-type-scale-20/
+- https://layers.autocaddesignpro.com/guides/draft-a-brand-kit-21/
+- https://layers.autocaddesignpro.com/guides/define-spacing-tokens-22/
+- https://layers.autocaddesignpro.com/guides/compare-component-options-23/
+- https://layers.autocaddesignpro.com/guides/export-design-notes-24/
+- https://layers.autocaddesignpro.com/guides/check-color-contrast-25/
